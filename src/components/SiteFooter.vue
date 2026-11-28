@@ -97,6 +97,7 @@ const GROUPS = [
     id: 'nitomatch', name: 'NitoMatch', color: '#A3E635', icon: 'ball',
     tag: { fr: 'analyse vidéo du badminton', en: 'badminton video analysis' },
     links: [
+      { icon: 'globe', label: L.site, handle: 'nitomatch.com', url: 'https://nitomatch.com' },
       { icon: 'flag', label: L.roadmap, to: '/roadmaps/nitomatch' },
       { icon: 'flow', label: L.workflow, to: '/workflows/nitomatch-analysis' },
     ],

@@ -256,7 +256,7 @@
       "name": "NitoMatch",
       "color": "#A3E635",
       "icon": "ball",
-      "url": null,
+      "url": "https://nitomatch.com",
       "pitch": {
         "fr": "L'analyse vidéo des sports de raquette, sur ton propre PC : un HUD de retransmission, les stats de chaque joueur, le score et des conseils. Le badminton d'abord, en open source.",
         "en": "Video analysis for racket sports, on your own PC: a broadcast-style HUD, every player's stats, the score and coaching tips. Badminton first, open source."
@@ -370,8 +370,8 @@
             "en": "Going open source"
           },
           "text": {
-            "fr": "Dépôt public sous licence AGPL, règles de contribution, et le site nitomatch.com avec une démo jouable dans le navigateur et le guide d'installation.",
-            "en": "A public repository under the AGPL licence, contribution rules, and the nitomatch.com website with a demo you can play in the browser and the install guide."
+            "fr": "Le site nitomatch.com est en ligne avec une démo jouable dans le navigateur (version démo uniquement). Reste à venir : le dépôt public sous licence AGPL, les règles de contribution et le guide d'installation.",
+            "en": "The nitomatch.com website is online with a demo you can play in the browser (demo only for now). Still to come: the public repository under the AGPL licence, contribution rules and the install guide."
           }
         },
         {
