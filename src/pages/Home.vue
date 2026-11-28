@@ -160,14 +160,15 @@ const EXPERIMENTS = [
     cta: { fr: 'Essayer nitosouris.com', en: 'Try nitosouris.com' },
   },
   {
-    id: 'nitomatch', num: 'EXP_03', name: 'NitoMatch', color: '#A3E635', icon: 'ball', url: null,
-    tag: { fr: 'analyse vidéo des sports de raquette · open source', en: 'video analysis for racket sports · open source' },
+    id: 'nitomatch', num: 'EXP_03', name: 'NitoMatch', color: '#A3E635', icon: 'ball', url: 'https://nitomatch.com',
+    tag: { fr: 'analyse vidéo des sports de raquette · démo en ligne', en: 'video analysis for racket sports · demo online' },
     text: { fr: 'Les pros ont des analystes et des caméras partout. Nous, au club, on a un téléphone : je filme le match, mon PC en sort un HUD de retransmission, les stats et des conseils.', en: 'Pros have analysts and cameras everywhere. We, at the club, have a phone: I film the match, my PC turns it into a broadcast-style HUD, stats and coaching tips.' },
     points: [
       { fr: 'Le badminton d’abord : joueurs, volant, coups et score, tout lu dans la vidéo', en: 'Badminton first: players, shuttle, shots and score, all read from the video' },
       { fr: 'Tout tourne en local sur la carte graphique, aucune vidéo envoyée', en: 'It all runs locally on the graphics card, no video uploaded' },
-      { fr: 'Open source, avec une démo à essayer dans le navigateur', en: 'Open source, with a demo to try in the browser' },
+      { fr: 'La démo est en ligne : tout le parcours d’analyse dans le navigateur. L’appli et le code open source arrivent bientôt', en: 'The demo is online: the whole analysis flow in the browser. The app and the open-source code are coming soon' },
     ],
+    cta: { fr: 'Essayer la démo sur nitomatch.com', en: 'Try the demo on nitomatch.com' },
   },
 ]
 
