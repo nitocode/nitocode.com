@@ -425,6 +425,99 @@
       ]
     },
     {
+      "id": "afrenchcouple",
+      "name": "A French Couple",
+      "color": "#FF6B81",
+      "icon": "heart",
+      "url": "https://www.instagram.com/a_french_couple",
+      "pitch": {
+        "fr": "Le compte Instagram qu'on tient à deux. En décembre 2026 : un calendrier de l'Avent pour apprendre le Melbourne shuffle à notre fille de 4 ans, une vidéo par jour.",
+        "en": "The Instagram account we run as a couple. In December 2026: an Advent calendar to teach the Melbourne shuffle to our 4-year-old daughter, one video a day."
+      },
+      "milestones": [
+        {
+          "id": "day-1",
+          "status": "done",
+          "when": {
+            "fr": "1er décembre 2026",
+            "en": "December 1st, 2026"
+          },
+          "title": {
+            "fr": "Jour 1 : le métronome",
+            "en": "Day 1: the metronome"
+          },
+          "text": {
+            "fr": "Avant les pas, le rythme : bouger en mesure sur un tempo simple. Et l'histoire de comment tout a commencé, il y a 17 ans.",
+            "en": "Before the steps, the rhythm: moving in time to a simple beat. And the story of how it all began, 17 years ago."
+          }
+        },
+        {
+          "id": "week-1",
+          "status": "in-progress",
+          "when": {
+            "fr": "1er → 7 décembre",
+            "en": "December 1st → 7th"
+          },
+          "title": {
+            "fr": "Semaine 1 : le rythme et le Running Man",
+            "en": "Week 1: rhythm and the Running Man"
+          },
+          "text": {
+            "fr": "Jeux de rythme, « 1, 2, 3… freeze ! », du scotch au sol pour décomposer le Running Man, et un premier essai en musique.",
+            "en": "Rhythm games, “1, 2, 3… freeze!”, tape on the floor to break down the Running Man, and a first try to music."
+          }
+        },
+        {
+          "id": "week-2",
+          "status": "upcoming",
+          "when": {
+            "fr": "8 → 14 décembre",
+            "en": "December 8th → 14th"
+          },
+          "title": {
+            "fr": "Semaine 2 : le T-Step et les jeux",
+            "en": "Week 2: the T-Step and games"
+          },
+          "text": {
+            "fr": "Le pivot talon-pointe façon essuie-glace, un DDR maison au scotch, et l'arrivée d'un jeu de danse avec suivi caméra.",
+            "en": "The heel-toe pivot like a windscreen wiper, a homemade tape DDR, and a camera-tracked dance game."
+          }
+        },
+        {
+          "id": "week-3",
+          "status": "upcoming",
+          "when": {
+            "fr": "15 → 21 décembre",
+            "en": "December 15th → 21st"
+          },
+          "title": {
+            "fr": "Semaine 3 : sa musique, son style",
+            "en": "Week 3: her music, her style"
+          },
+          "text": {
+            "fr": "Elle choisit sa chanson, on crée son niveau dans le jeu, premier kick ou spin, et on accélère le tempo.",
+            "en": "She picks her song, we build her own level in the game, a first kick or spin, and we speed up the tempo."
+          }
+        },
+        {
+          "id": "final",
+          "status": "upcoming",
+          "when": {
+            "fr": "24 décembre 2026",
+            "en": "December 24th, 2026"
+          },
+          "title": {
+            "fr": "Le grand final de Noël",
+            "en": "The big Christmas finale"
+          },
+          "text": {
+            "fr": "Une chorégraphie à trois, papa, maman et notre fille, avec son évolution du jour 1 au jour 24.",
+            "en": "A three-person routine, dad, mum and our daughter, with her progress from day 1 to day 24."
+          }
+        }
+      ]
+    },
+    {
       "id": "nitocode",
       "name": "Nitocode",
       "color": "#9B7BFF",

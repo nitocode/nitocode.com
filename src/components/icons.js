@@ -23,6 +23,11 @@ export const ICONS = {
     '....s...s...', '...s...s....', '....s...s...', '............', '#########...', '#mmmmmmm###.',
     '#mmmmmmm#.#.', '#mmmmmmm#.#.', '#mmmmmmm###.', '.#mmmmm#....', '..#####.....', '############',
   ]] },
+  heart: { palette: { '#': '#0F1115', b: '#3B6FE0', w: '#F4F1EA', r: '#E0475B' }, frames: [[
+    '.###...###.', '#bbb#.#rrr#', '#bbbw#wrrr#', '#bbbwwwrrr#', '#bbbwwwrrr#', '.#bbwwwrr#.', '..#bwwwr#..', '...#wwr#...', '....#w#....', '.....#.....',
+  ], [
+    '...........', '.###...###.', '#bbb#.#rrr#', '#bbbw#wrrr#', '#bbbwwwrrr#', '.#bbwwwrr#.', '..#bwwwr#..', '...#wwr#...', '....#w#....', '.....#.....',
+  ]] },
   ball: { palette: { '#': '#0F1115', w: '#F4F1EA', k: '#0F1115', g: '#A3E635' }, frames: [[
     '....####....', '..##wwww##..', '.#wwwkkwww#.', '.#wwkkkkww#.', '#wwwwkkwwww#', '#kwwwwwwwwk#',
     '#kkwwwwwwkk#', '#kwwwkkwwwk#', '.#wwkkkkww#.', '.#wwwkkwww#.', '..##wwww##..', 'gg..####..gg',
