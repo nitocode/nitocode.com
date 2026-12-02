@@ -102,6 +102,14 @@ const GROUPS = [
       { icon: 'flow', label: L.workflow, to: '/workflows/nitomatch-analysis' },
     ],
   },
+  {
+    id: 'afrenchcouple', name: 'A French Couple', color: '#FF6B81', icon: 'heart',
+    tag: { fr: 'notre compte de couple', en: 'our couple account' },
+    links: [
+      { icon: 'instagram', label: 'Instagram', handle: '@a_french_couple', url: 'https://www.instagram.com/a_french_couple' },
+      { icon: 'flag', label: L.roadmap, to: '/roadmaps/afrenchcouple' },
+    ],
+  },
 ]
 
 const active = reactive({})

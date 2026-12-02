@@ -170,13 +170,24 @@ const EXPERIMENTS = [
     ],
     cta: { fr: 'Essayer la démo sur nitomatch.com', en: 'Try the demo on nitomatch.com' },
   },
+  {
+    id: 'afrenchcouple', num: 'EXP_04', name: 'A French Couple', color: '#FF6B81', icon: 'heart', url: 'https://www.instagram.com/a_french_couple',
+    tag: { fr: 'notre compte de couple · Instagram', en: 'our couple account · Instagram' },
+    text: { fr: "Le compte qu'on tient à deux avec ma femme. En décembre, on se lance un défi : un calendrier de l'Avent pour apprendre le Melbourne shuffle à notre fille de 4 ans.", en: 'The account my wife and I run together. In December, we take on a challenge: an Advent calendar to teach the Melbourne shuffle to our 4-year-old daughter.' },
+    points: [
+      { fr: 'Une vidéo par jour, du 1er au 24 décembre', en: 'One video a day, from December 1st to 24th' },
+      { fr: 'On dansait déjà le shuffle en 2013 : les archives ressortent', en: 'We were already shuffling back in 2013: the archives are back' },
+      { fr: "Montage avec l'IA, et un emoji qui suit le visage des enfants pour le cacher", en: "Edited with AI, with an emoji that follows the kids' faces to hide them" },
+    ],
+    cta: { fr: 'Suivre sur Instagram', en: 'Follow on Instagram' },
+  },
 ]
 
 usePage({
   title: { fr: "Nitocode · j'expérimente pour moi, tout le monde en profite", en: 'Nitocode · I experiment for myself, and everyone benefits' },
   description: {
-    fr: "Nitocode : je pars de mes propres problèmes, j'expérimente le soir, et ce qui marche, je le partage pour que tout le monde en profite. Noubal, Nitosouris, NitoMatch.",
-    en: 'Nitocode: I start from my own problems, experiment at night, and what works, I share so everyone can benefit. Noubal, Nitosouris, NitoMatch.',
+    fr: "Nitocode : je pars de mes propres problèmes, j'expérimente le soir, et ce qui marche, je le partage pour que tout le monde en profite. Noubal, Nitosouris, NitoMatch, A French Couple.",
+    en: 'Nitocode: I start from my own problems, experiment at night, and what works, I share so everyone can benefit. Noubal, Nitosouris, NitoMatch, A French Couple.',
   },
   path: '/',
   full: true,
