@@ -13,7 +13,7 @@ Pousser sur `main` suffit : `.github/workflows/deploy.yml` construit et publie l
 ## Où est quoi
 | Quoi | Où |
 |---|---|
-| Pages | `src/pages/` (Home, Roadmaps, Roadmap, Workflows, Workflow) |
+| Pages | `src/pages/` (Home, Roadmaps, Roadmap, Workflows, Workflow, Legal) |
 | Roadmaps (jalons, statuts) | `src/data/roadmaps.json` — `status` : `done`, `in-progress`, `upcoming` |
 | Workflows (étapes, bulles) | `src/data/workflows.js` — `who` : `me`, `ai`, `auto` |
 | Icônes pixel | `src/components/icons.js` (une grille de caractères par image) |

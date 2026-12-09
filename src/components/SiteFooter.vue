@@ -36,6 +36,7 @@
           <RouterLink to="/">nitocode.com</RouterLink>
           <RouterLink to="/roadmaps">Roadmaps</RouterLink>
           <RouterLink to="/workflows">Workflows</RouterLink>
+          <RouterLink to="/mentions-legales">{{ t(T.legal) }}</RouterLink>
         </nav>
       </div>
     </div>
@@ -51,6 +52,7 @@ const T = {
   title: { fr: 'Me suivre', en: 'Follow me' },
   signature: { fr: 'codé la nuit, utile le jour', en: 'coded at night, useful by day' },
   nav: { fr: 'Pied de page', en: 'Footer' },
+  legal: { fr: 'Mentions légales', en: 'Legal notice' },
 }
 const L = {
   site: { fr: 'Le site', en: 'Website' },
