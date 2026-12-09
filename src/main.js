@@ -6,6 +6,7 @@ import Roadmaps from './pages/Roadmaps.vue'
 import Roadmap from './pages/Roadmap.vue'
 import Workflows from './pages/Workflows.vue'
 import Workflow from './pages/Workflow.vue'
+import Legal from './pages/Legal.vue'
 import roadmaps from './data/roadmaps.json'
 import { WORKFLOWS } from './data/workflows.js'
 
@@ -16,6 +17,8 @@ const routes = [
   ...roadmaps.projects.map(p => ({ path: `/roadmaps/${p.id}`, component: Roadmap, props: { id: p.id } })),
   { path: '/workflows', component: Workflows },
   ...WORKFLOWS.map(w => ({ path: `/workflows/${w.id}`, component: Workflow, props: { id: w.id } })),
+  { path: '/mentions-legales', component: Legal },
+  { path: '/legal', redirect: '/mentions-legales' },
   // Old names of NitoMatch (Nitobad → NitoSports → NitoMatch, 2026-11-25): keep shared links working
   { path: '/roadmaps/nitosports', redirect: '/roadmaps/nitomatch' },
   { path: '/workflows/nitosports-match', redirect: '/workflows/nitomatch-analysis' },
