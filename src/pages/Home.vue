@@ -133,7 +133,7 @@ const T = {
   joinBtn: { fr: 'Rejoindre le Discord', en: 'Join the Discord' },
 }
 
-const DISCORD = 'https://discord.gg/FRH3RZRh5'
+const DISCORD = 'https://discord.gg/98JSe3WBRP'
 const CHANNELS = ['annonces', 'nitomatch', 'noubal', 'nitosouris', 'idées']
 
 const EXPERIMENTS = [
